@@ -1,0 +1,128 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fff6fa">
+  <meta name="description" content="money 校园零花钱生态平台：悬赏、约拍约妆、动态空间与校园服务。">
+  <title>money · 校园零花钱</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23ff2fa8'/%3E%3Cpath d='M18 22h28M18 34h28M18 46h19' stroke='white' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳到主要内容</a>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="主导航">
+      <a class="brand" href="#/home" data-route="home" aria-label="money 首页">
+        <span class="brand-word">money</span>
+        <span class="brand-caption">校园零花钱</span>
+      </a>
+      <nav class="side-nav" aria-label="功能导航">
+        <button class="nav-item is-active" type="button" data-route="home">
+          <span class="nav-icon" data-icon="home"></span><span>首页</span>
+        </button>
+        <button class="nav-item" type="button" data-route="bounty">
+          <span class="nav-icon" data-icon="bounty"></span><span>悬赏大厅</span>
+        </button>
+        <button class="nav-item" type="button" data-route="feed">
+          <span class="nav-icon" data-icon="feed"></span><span>动态空间</span>
+        </button>
+        <button class="nav-item" type="button" data-route="messages">
+          <span class="nav-icon" data-icon="message"></span><span>消息</span><span class="nav-dot" aria-label="有未读消息"></span>
+        </button>
+        <button class="nav-item" type="button" data-route="me">
+          <span class="nav-icon" data-icon="user"></span><span>我的</span>
+        </button>
+      </nav>
+      <div class="sidebar-footer">
+        <p>赚零花就上小零花</p>
+        <button type="button" class="school-mini" data-action="open-school">
+          <span class="mini-dot"></span>
+          <span data-school-name>江城大学</span>
+          <span class="chevron" data-icon="chevron"></span>
+        </button>
+      </div>
+    </aside>
+
+    <main class="workspace" id="main-content">
+      <header class="topbar">
+        <button type="button" class="school-switch" data-action="open-school" aria-haspopup="dialog">
+          <span class="school-pin" data-icon="pin"></span>
+          <span class="school-switch-copy">
+            <span class="eyebrow">当前学校</span>
+            <strong data-school-name>江城大学</strong>
+          </span>
+          <span class="chevron" data-icon="chevron"></span>
+        </button>
+        <div class="topbar-actions">
+          <button type="button" class="icon-button" data-action="open-search" aria-label="搜索">
+            <span data-icon="search"></span>
+          </button>
+          <button type="button" class="icon-button has-badge" data-action="open-notifications" aria-label="通知">
+            <span data-icon="bell"></span>
+            <span class="badge" aria-hidden="true">3</span>
+          </button>
+        </div>
+      </header>
+      <div class="page" id="page" aria-live="polite"></div>
+    </main>
+
+    <aside class="rail" aria-label="校园侧栏">
+      <section class="rail-card profile-card">
+        <div class="profile-top">
+          <div class="avatar avatar-rose" aria-hidden="true"><span>满</span></div>
+          <div>
+            <h3>林小满</h3>
+            <p><span data-school-name>江城大学</span> · 设计学院</p>
+          </div>
+        </div>
+        <div class="profile-metrics">
+          <div><strong>4.9</strong><span>综合评分</span></div>
+          <div><strong>96</strong><span>信用分</span></div>
+          <div><strong>12</strong><span>已完成</span></div>
+        </div>
+        <button type="button" class="text-button" data-route="me">查看个人主页 <span data-icon="arrow"></span></button>
+      </section>
+
+      <section class="rail-card">
+        <div class="rail-heading">
+          <div><span class="eyebrow">本周热榜</span><h3>校园里正在发生</h3></div>
+          <span class="tiny-pill">实时</span>
+        </div>
+        <ol class="hot-list">
+          <li><span class="rank is-hot">1</span><div><strong>东门快递代取高峰</strong><small>42 人正在关注</small></div></li>
+          <li><span class="rank">2</span><div><strong>毕业照约拍档期</strong><small>本周新增 18 个档期</small></div></li>
+          <li><span class="rank">3</span><div><strong>闲置相机镜头转让</strong><small>同校面交，已验机</small></div></li>
+        </ol>
+      </section>
+
+      <section class="rail-card safety-card">
+        <span class="safety-icon" data-icon="shield"></span>
+        <h3>交易有保障</h3>
+        <p>赏金由平台托管，确认完成后到账；争议可在 7 天内申请仲裁。</p>
+      </section>
+    </aside>
+  </div>
+
+  <nav class="mobile-dock" aria-label="移动端导航">
+    <button class="dock-item is-active" type="button" data-route="home"><span data-icon="home"></span><span>首页</span></button>
+    <button class="dock-item" type="button" data-route="bounty"><span data-icon="bounty"></span><span>悬赏</span></button>
+    <button class="dock-item" type="button" data-route="feed"><span data-icon="feed"></span><span>动态</span></button>
+    <button class="dock-item" type="button" data-route="messages"><span data-icon="message"></span><span>消息</span><span class="dock-badge">3</span></button>
+    <button class="dock-item" type="button" data-route="me"><span data-icon="user"></span><span>我的</span></button>
+  </nav>
+
+  <button class="fab" type="button" data-action="open-publish" aria-label="发布悬赏">
+    <span data-icon="plus"></span><span>发布</span>
+  </button>
+
+  <div class="modal-root" id="modalRoot"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./assets/app.js"></script>
+</body>
+</html>
+
