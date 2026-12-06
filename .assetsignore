@@ -1,0 +1,14 @@
+# Build-time files must not be uploaded as static assets
+node_modules
+.git
+.gitignore
+.wrangler
+.dev.vars
+.env
+.env.*
+package.json
+package-lock.json
+wrangler.jsonc
+.assetsignore
+README.md
+*.zip
